@@ -1,0 +1,5 @@
+[2026-04-02 23:01:47] Logs cleared by user.
+[2026-04-02 23:02:02] Continuous monitoring started (interval: 60s)
+[2026-04-02 23:02:03] AUTO - CPU: N/A% | MEM: % | DISK: 76G% | PROCS: 0
+[2026-04-02 23:02:13] Continuous monitoring stopped.
+[2026-04-02 23:02:15] Server Health Monitor exited.
